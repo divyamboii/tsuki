@@ -8,10 +8,6 @@
     "web": {
       "root": "apps/web",
       "framework": "nextjs"
-    },
-    "auth": {
-      "root": "packages/auth",
-      "runtime": "node"
     }
   },
   "rewrites": [
