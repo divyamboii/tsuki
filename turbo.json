@@ -1,31 +1,35 @@
+
 {
   "$schema": "https://turbo.build/schema.json",
   "ui": "tui",
   "globalEnv": [
     "DATABASE_URL",
+    "DATABASE_URL_UNPOOLED",
     "LOCAL_DATABASE_HTTP_ENDPOINT",
-    "BETTER_AUTH_SECRET",
+    "BETTER_AUTH_*",
     "SYNC_SECRET",
-    "IMAGEKIT_PRIVATE_KEY",
-    "IMAGEKIT_PUBLIC_KEY",
-    "IMAGEKIT_URL_ENDPOINT",
-    "NEXT_PUBLIC_APP_URL",
-    "NEXT_PUBLIC_API_URL",
+    "IMAGEKIT_*",
+    "NEXT_PUBLIC_*",
     "NODE_ENV",
     "CI",
-    "RESEND_API_KEY",
-    "RESEND_FROM_EMAIL",
+    "RESEND_*",
     "SYNC_CRON_BUDGET_MS",
     "CRON_SECRET",
-    "NEXT_PUBLIC_GIPHY_BIO_KEY",
-    "NEXT_PUBLIC_GIPHY_REVIEW_KEY",
-    "NEXT_PUBLIC_SITE_URL",
-    "GOOGLE_SITE_VERIFICATION"
+    "GOOGLE_SITE_VERIFICATION",
+    "POSTGRES_*",
+    "PG*",
+    "NEON_*",
+    "VITE_NEON_*",
+    "AWS_*",
+    "VERCEL_*"
   ],
   "tasks": {
     "build": {
       "dependsOn": ["^build"],
-      "outputs": [".next/**", "!.next/cache/**"]
+      "outputs": [
+        ".next/**",
+        "!.next/cache/**"
+      ]
     },
     "typecheck": {
       "dependsOn": ["^typecheck"]
